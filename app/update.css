@@ -1,0 +1,572 @@
+header nav {
+  margin-left: auto;
+}
+.theme,
+.viewProfile,
+.documents,
+.reader .links button,
+.projectSheet .links button,
+.activeFilters button {
+  border-radius: 24px;
+  padding: 10px 15px;
+  background: #205650;
+  color: white;
+  font: 600 14px var(--body, sans-serif);
+  pointer-events: auto;
+  cursor: pointer;
+}
+.theme {
+  padding: 9px;
+  background: #fffced;
+  color: #193849;
+  border: 1px solid #284d5625;
+  max-width: 98px;
+}
+header .profileButton {
+  display: flex;
+  padding: 0;
+  height: 48px;
+  width: 48px;
+}
+header .profileButton img {
+  width: 100%;
+  height: 100%;
+}
+.heroActions,
+.activeFilters {
+  display: flex;
+  gap: 12px;
+  align-items: stretch;
+}
+.viewProfile {
+  border-radius: 10px;
+  font-size: 16px;
+  padding-inline: 24px;
+  box-shadow: 0 4px #153833;
+}
+.activeFilters {
+  flex-wrap: wrap;
+  margin: 0 0 14px;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.activeFilters span {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #dcebe6;
+  color: #20413e;
+}
+.reader fieldset {
+  border: 0;
+  margin: 15px 0;
+  padding: 0;
+}
+.reader label {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.reader label:has(:checked) {
+  background: #dcebe6;
+  color: #20413e;
+}
+.reader iframe {
+  border: 0;
+  width: 100%;
+  height: 55vh;
+  margin-top: 12px;
+}
+.resumeHead {
+  flex-wrap: wrap;
+}
+.resumeHead > div {
+  flex: 1;
+  min-width: min(210px, 100%);
+}
+.dialogbar {
+  gap: 6px;
+}
+.dialogbar .theme {
+  margin-left: auto;
+}
+.dialogbar .exit {
+  flex-shrink: 0;
+}
+.hint,
+.mapTip {
+  position: absolute;
+  z-index: 2;
+  background: #fffdf4;
+  color: #1e3c4a;
+  font-weight: 600;
+  border-radius: 36px;
+  box-shadow: 0 6px 18px #1235;
+  padding: 13px 18px;
+  transform: translate(-50%, -100%);
+  width: max-content;
+  max-width: 225px;
+  font-size: 14px;
+}
+.hint:before,
+.hint:after {
+  content: "";
+  position: absolute;
+  background: inherit;
+  border-radius: 50%;
+  z-index: -1;
+}
+.hint:before {
+  width: 39px;
+  height: 35px;
+  top: -10px;
+  left: 25%;
+  box-shadow:
+    26px -3px #fffdf4,
+    52px 2px #fffdf4;
+}
+.hint:after {
+  width: 12px;
+  height: 12px;
+  bottom: -7px;
+  left: 45%;
+  box-shadow: 10px 10px 0 -3px #fffdf4;
+}
+.islandMap {
+  position: relative;
+}
+.mapTip {
+  left: 50%;
+  top: 54%;
+  font-size: 12px;
+  padding: 5px 10px;
+  pointer-events: none;
+}
+@media screen {
+  [data-theme="dark"] .hud figcaption {
+    background: #112637;
+    color: white;
+  }
+  main.walking[data-theme="dark"] .moon {
+    left: 19%;
+    top: 15%;
+  }
+  [data-theme="dark"] .hint:hover {
+    color: #1e3c4a;
+    background: #fffdf4;
+  }
+
+  main[data-theme="dark"] {
+    background: linear-gradient(#08142e, #183863 62%, #4b6883);
+    color-scheme: dark;
+    color: #eef6ff;
+  }
+  [data-theme="dark"]
+    :is(.resume .availability, .info a, .warning a, .display, .warning) {
+    background: #1b4050;
+    color: #e3f8fa;
+  }
+  [data-theme="dark"] :is(.pool, .showcase, .cover) {
+    background: radial-gradient(
+      ellipse at 45% 80%,
+      #2c5160,
+      #162f47 60%,
+      #0a1b34
+    );
+    color: #faf7e8;
+  }
+  [data-theme="dark"] .sky {
+    background: none;
+  }
+  .star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    border-radius: 50%;
+    background: white;
+    opacity: 0.35;
+    animation: twinkle 5s infinite alternate;
+  }
+  @keyframes twinkle {
+    to {
+      opacity: 0.09;
+    }
+  }
+  .moon {
+    width: clamp(40px, 6vw, 90px);
+    position: absolute;
+    left: 7%;
+    top: 14%;
+    filter: drop-shadow(0 0 16px #ffefcb44);
+  }
+  [data-theme="dark"]
+    :is(
+      dialog,
+      article,
+      .dialogbar,
+      .catalogue,
+      .projectSheet,
+      .repo,
+      .lab,
+      .toolbar,
+      .filters,
+      .intro .retry,
+      .resume,
+      .projects li
+    ) {
+    background: #102337;
+    color: #eaf2fb;
+    border-color: #49677b;
+  }
+  [data-theme="dark"]
+    :is(
+      .intro p,
+      h2,
+      h3,
+      small,
+      p,
+      a,
+      .line small,
+      .return,
+      .controlsLink,
+      .eyebrow,
+      .headline,
+      .facts,
+      .role,
+      .entry button,
+      .resume a,
+      .stack,
+      .metrics,
+      .availability
+    ) {
+    color: #deebfa;
+  }
+  [data-theme="dark"] :is(.intro h1) {
+    text-shadow: 0 3px #203155;
+  }
+  [data-theme="dark"]
+    :is(
+      button:not(.explore, .display, .hint),
+      .theme,
+      .filters label,
+      .filters select,
+      .filters input,
+      .links a,
+      .tags span,
+      .resumeActions a,
+      .projects small,
+      .entry,
+      .email,
+      .lab aside,
+      .techDetail
+    ) {
+    background: #213f56;
+    color: #f2f9ff;
+    border-color: #47647d;
+  }
+  [data-theme="dark"]
+    :is(
+      button:hover,
+      button[aria-pressed="true"],
+      .reader label:has(:checked)
+    ) {
+    background: #246960;
+    color: white;
+  }
+  [data-theme="dark"]
+    :is(
+      .info,
+      .techList button,
+      .poolHint,
+      .labTools,
+      .arena,
+      .profile,
+      .dialogbar,
+      .role,
+      .resume .line small
+    ) {
+    background-color: #102337;
+    color: #deebfa;
+  }
+  [data-theme="dark"] .filters input::placeholder {
+    color: #cedce7;
+  }
+}
+@media (max-width: 1850px) {
+  main .intro {
+    top: 74px;
+  }
+  main .intro h1 {
+    font-size: clamp(36px, min(7vw, 8vh), 78px);
+  }
+}
+@media (max-width: 760px) {
+  main .intro {
+    top: 83px;
+    padding: 0 12px;
+  }
+  main .intro p {
+    max-width: 370px;
+    margin: 10px auto 16px;
+    font-size: 15px;
+  }
+  main .intro h1 {
+    font-size: 9.6vw;
+  }
+  .heroActions button {
+    font-size: 14px;
+    padding: 12px;
+    gap: 5px;
+  }
+  .theme {
+    font-size: 13px;
+    padding: 7px;
+  }
+  .dialogbar strong {
+    display: none;
+  }
+  .dialogbar kbd {
+    display: none;
+  }
+  .reader .links {
+    gap: 7px;
+  }
+  .reader .links :is(a, button) {
+    font-size: 13px;
+    padding: 10px;
+  }
+  .dialogbar .crumb {
+    font-size: 12px;
+  }
+  .dialogbar .exit {
+    width: 32px;
+    padding: 3px;
+  }
+  .resumeHead {
+    gap: 10px;
+  }
+  .documents {
+    margin-left: auto;
+  }
+  .moon {
+    top: 2%;
+    left: 3%;
+  }
+  main.walking[data-theme="dark"] .moon {
+    top: 11%;
+    left: 42%;
+  }
+  header nav {
+    gap: 5px;
+  }
+}
+@media (max-width: 355px) {
+  header .profileButton {
+    width: 38px;
+    height: 38px;
+  }
+  header .guide {
+    padding-inline: 8px;
+    gap: 3px;
+  }
+  .theme {
+    max-width: 75px;
+  }
+  .heroActions {
+    gap: 7px;
+  }
+  .heroActions button {
+    padding-inline: 9px;
+  }
+  .heroActions svg {
+    display: none;
+  }
+}
+@media (max-height: 650px) {
+  main .intro {
+    top: 58px;
+  }
+  main .intro h1 {
+    font-size: 34px;
+  }
+  main .intro p {
+    display: none;
+  }
+  .heroActions {
+    margin-top: 8px;
+  }
+  .heroActions button {
+    padding: 8px 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  main *,
+  main *:before,
+  main *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+  html,
+  body,
+  main {
+    height: auto !important;
+    overflow: visible !important;
+    background: white !important;
+  }
+  main > :not(dialog),
+  dialog.printable button {
+    display: none !important;
+  }
+  dialog.printable {
+    height: auto !important;
+    position: static !important;
+    border: none;
+    padding: 0;
+  }
+  dialog.printable article {
+    padding: 0;
+    width: 100%;
+    max-width: none;
+  }
+  .resume,
+  .resume * {
+    font-size: 9.6pt !important;
+    line-height: 1.21 !important;
+    color: #182d35 !important;
+  }
+  .resume h2 {
+    font-size: 21pt !important;
+  }
+  .resume h3 {
+    font-size: 13pt !important;
+    margin: 9pt 0 4pt !important;
+  }
+  .resume p,
+  .resume nav,
+  .resume ul,
+  .resume .line,
+  .resume section {
+    margin: 2pt 0 !important;
+    padding: 0 !important;
+  }
+  .resume .projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4pt 10pt;
+  }
+  .resume .projects li {
+    padding: 2pt;
+    gap: 1pt;
+    break-inside: avoid;
+  }
+  .resume .projects li > span {
+    display: none;
+  }
+  .resume .line {
+    break-inside: avoid;
+    grid-template-columns: 160px 1fr;
+  }
+  .resume .line small {
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  .resumeHead img {
+    width: 60pt;
+    height: 60pt;
+  }
+  .resume .resumeActions a {
+    padding: 2pt;
+  }
+}
+
+.interestsExhibit {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-block: 20px;
+}
+.interestsExhibit section {
+  padding: 20px;
+  border-radius: 16px;
+  background: #59a89e20;
+  border-top: 4px solid #51a797;
+}
+.interestsExhibit section:first-child {
+  background: #e59b6120;
+  border-color: #d98253;
+}
+.interestsExhibit section:nth-child(3) {
+  background: #609bd520;
+  border-color: #609bd5;
+}
+.interestsExhibit section:nth-child(4) {
+  background: #a084d520;
+  border-color: #a084d5;
+}
+.interestsExhibit .interestLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  min-height: 32px;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.interestLink:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.interestsExhibit h3 {
+  margin: 10px 0;
+  font-size: 21px;
+}
+.interestsExhibit p {
+  font-size: 15px;
+  margin: 0;
+}
+.headshot,
+header button.profileButton {
+  overflow: hidden;
+  border-radius: 50%;
+  flex: none;
+}
+.headshot {
+  display: block;
+  width: 96px;
+  height: 96px;
+}
+header button.profileButton img,
+.resumeHead .headshot img {
+  object-position: 50% 34%;
+  width: 100%;
+  height: 100%;
+  transform: scale(1.16);
+  border: 0;
+  border-radius: 0;
+  object-fit: cover;
+}
+header button.profileButton img {
+  transform: scale(1.17);
+}
+@media (max-width: 560px) {
+  .headshot {
+    height: 72px;
+    width: 72px;
+  }
+}
+@media print {
+  .headshot {
+    height: 60pt;
+    width: 60pt;
+  }
+}

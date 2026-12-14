@@ -1,0 +1,9 @@
+.env*
+.tripo
+node_modules
+.next
+out
+
+
+docs
+tests
