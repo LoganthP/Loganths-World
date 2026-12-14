@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" width="1000" height="190" role="img" aria-label="Visitor journey: land, explore, enter, discover, profile, connect">
+<rect width="1000" height="190" rx="18" fill="#fffaf0"/>
+<g font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+<line x1="155" y1="95" x2="181" y2="95" stroke="#d6cdb8" stroke-width="2"/>
+<circle r="4" fill="#3f9c88"><animateMotion path="M155,95 H181" dur="1.2s" begin="0.00s" repeatCount="indefinite"/></circle>
+<line x1="321" y1="95" x2="347" y2="95" stroke="#d6cdb8" stroke-width="2"/>
+<circle r="4" fill="#d9902f"><animateMotion path="M321,95 H347" dur="1.2s" begin="0.25s" repeatCount="indefinite"/></circle>
+<line x1="487" y1="95" x2="513" y2="95" stroke="#d6cdb8" stroke-width="2"/>
+<circle r="4" fill="#7562aa"><animateMotion path="M487,95 H513" dur="1.2s" begin="0.50s" repeatCount="indefinite"/></circle>
+<line x1="653" y1="95" x2="679" y2="95" stroke="#d6cdb8" stroke-width="2"/>
+<circle r="4" fill="#4e74b0"><animateMotion path="M653,95 H679" dur="1.2s" begin="0.75s" repeatCount="indefinite"/></circle>
+<line x1="819" y1="95" x2="845" y2="95" stroke="#d6cdb8" stroke-width="2"/>
+<circle r="4" fill="#c5694e"><animateMotion path="M819,95 H845" dur="1.2s" begin="1.00s" repeatCount="indefinite"/></circle>
+<rect x="15" y="35" width="140" height="120" rx="16" fill="#ffffff" stroke="#2f9f99" stroke-width="2" stroke-opacity="0.35"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="0s" repeatCount="indefinite"/></rect>
+<rect x="15" y="35" width="140" height="8" rx="4" fill="#2f9f99"/>
+<text x="85" y="84" font-size="28">🌍</text>
+<text x="85" y="114" font-size="17" font-weight="700" fill="#1d2f3a">Land</text>
+<text x="85" y="136" font-size="12.5" fill="#5b6f73">Spin the globe</text>
+<rect x="181" y="35" width="140" height="120" rx="16" fill="#ffffff" stroke="#3f9c88" stroke-width="2" stroke-opacity="0.35"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="1s" repeatCount="indefinite"/></rect>
+<rect x="181" y="35" width="140" height="8" rx="4" fill="#3f9c88"/>
+<text x="251" y="84" font-size="28">🚶</text>
+<text x="251" y="114" font-size="17" font-weight="700" fill="#1d2f3a">Explore</text>
+<text x="251" y="136" font-size="12.5" fill="#5b6f73">Walk or ride</text>
+<rect x="347" y="35" width="140" height="120" rx="16" fill="#ffffff" stroke="#d9902f" stroke-width="2" stroke-opacity="0.35"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="2s" repeatCount="indefinite"/></rect>
+<rect x="347" y="35" width="140" height="8" rx="4" fill="#d9902f"/>
+<text x="417" y="84" font-size="28">🚪</text>
+<text x="417" y="114" font-size="17" font-weight="700" fill="#1d2f3a">Enter</text>
+<text x="417" y="136" font-size="12.5" fill="#5b6f73">7 destinations</text>
+<rect x="513" y="35" width="140" height="120" rx="16" fill="#ffffff" stroke="#7562aa" stroke-width="2" stroke-opacity="0.35"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="3s" repeatCount="indefinite"/></rect>
+<rect x="513" y="35" width="140" height="8" rx="4" fill="#7562aa"/>
+<text x="583" y="84" font-size="28">🧪</text>
+<text x="583" y="114" font-size="17" font-weight="700" fill="#1d2f3a">Discover</text>
+<text x="583" y="136" font-size="12.5" fill="#5b6f73">Lab &amp; projects</text>
+<rect x="679" y="35" width="140" height="120" rx="16" fill="#ffffff" stroke="#4e74b0" stroke-width="2" stroke-opacity="0.35"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="4s" repeatCount="indefinite"/></rect>
+<rect x="679" y="35" width="140" height="8" rx="4" fill="#4e74b0"/>
+<text x="749" y="84" font-size="28">📄</text>
+<text x="749" y="114" font-size="17" font-weight="700" fill="#1d2f3a">Profile</text>
+<text x="749" y="136" font-size="12.5" fill="#5b6f73">One page &amp; PDFs</text>
+<rect x="845" y="35" width="140" height="120" rx="16" fill="#ffffff" stroke="#c5694e" stroke-width="2" stroke-opacity="0.35"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6s" begin="5s" repeatCount="indefinite"/></rect>
+<rect x="845" y="35" width="140" height="8" rx="4" fill="#c5694e"/>
+<text x="915" y="84" font-size="28">✉️</text>
+<text x="915" y="114" font-size="17" font-weight="700" fill="#1d2f3a">Connect</text>
+<text x="915" y="136" font-size="12.5" fill="#5b6f73">Email · LinkedIn</text>
+</g></svg>
