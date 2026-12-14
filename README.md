@@ -481,16 +481,6 @@ Browsers block audio until you interact. Press the speaker button in the header 
 
 <div align="center">
 
-<br/>
-
-**Let’s connect**
-
-<a href="mailto:loganthp55@gmail.com"><img src="https://img.shields.io/badge/Email-loganthp55%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/loganth-p-158667280/"><img src="https://img.shields.io/badge/LinkedIn-Loganth_P-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/LoganthP"><img src="https://img.shields.io/badge/GitHub-LoganthP-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<br/><br/>
-
 <sub>If you enjoyed the walk, consider giving the repository a ⭐</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f9f99,50:8ec85f,100:c5694e&height=110&section=footer" width="100%" alt=""/>
